@@ -65,3 +65,8 @@
 	path = odoo-mastercore/mastercore_insight
 	url = git@github.com:odoo-mastercore/mastercore_insight.git
 	branch = 18.0
+
+[submodule "ingadhoc/miscellaneous"]
+	path = ingadhoc/miscellaneous
+	url = git@github.com:ingadhoc/miscellaneous.git
+	branch = 18.0
