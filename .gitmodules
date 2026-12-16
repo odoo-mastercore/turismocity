@@ -70,3 +70,8 @@
 	path = ingadhoc/miscellaneous
 	url = git@github.com:ingadhoc/miscellaneous.git
 	branch = 18.0
+
+[submodule "odoo-mastercore/odoo-chile-extension"]
+	path = odoo-mastercore/odoo-chile-extension
+	url = git@github.com:odoo-mastercore/odoo-chile-extension.git
+	branch = 18.0
