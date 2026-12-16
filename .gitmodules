@@ -65,3 +65,8 @@
 	path = odoo-mastercore/mastercore_insight
 	url = git@github.com:odoo-mastercore/mastercore_insight.git
 	branch = 18.0
+
+[submodule "odoo-mastercore/odoo-chile-extension"]
+	path = odoo-mastercore/odoo-chile-extension
+	url = git@github.com:odoo-mastercore/odoo-chile-extension.git
+	branch = 18.0
